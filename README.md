@@ -170,9 +170,9 @@ The company average is 16.12%, so Sales Representatives and Recruiters lose empl
 
 ## 🖼️ Screenshots:
 
-
+https://github.com/ShivaniSingh33/HR-Analytics/blob/main/Snapshot%20of%20the%20Dashboards.png
 
 ## 👤 Author
 [Shivani Singh]
 
-[LinkedIn](https://linkedin.com/in/your-profile) | [Portfolio](https://your-portfolio.com) | [Email](mailto:your-email@example.com)
+[LinkedIn]((http://linkedin.com/in/shivanisingh33))
