@@ -86,7 +86,7 @@ The model separates employee records from lookup tables so that filters work acr
 | SatisfiedLevel | Satisfaction scale lookup |
 | Measure_Table | Holds all DAX measures |
 
-> [Add the source of your dataset here.]
+
 
 ---
 
@@ -129,7 +129,6 @@ KPI cards show average job satisfaction, manager rating and tenure. A gauge and 
 | Avg Years at Company | Mean tenure |
 | Employees_Reviewed | Employees with a performance review |
 
-> [Add the DAX formulas here if you want to include them.]
 
 ---
 
