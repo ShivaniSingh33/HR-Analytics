@@ -12,8 +12,7 @@
 7. [Measures Used](#-measures-used)
 8. [Key Insights](#-key-insights)
 9. [Solutions and Recommendations](#-solutions-and-recommendations)
-10. [Dashboard Review and Feedback](#-dashboard-review-and-feedback)
-11. [Overview Snapshot](#-Overview-Snapsho)
+10. [Overview Snapshot](#-Overview-Snapsho)
 
 ---
 
@@ -173,19 +172,6 @@ The company average is 16.12%, so Sales Representatives and Recruiters lose empl
 | Manager ratings close to the middle of the scale | Provide leadership coaching and track manager rating by team |
 | Reliance on one location (California) | Plan hiring and retention for each state so that risk is not concentrated |
 
----
-
-## 🧪 Dashboard Review and Feedback
-
-Notes on how to make the report stronger:
-
-1. Average performance shows 1.02 on a gauge that runs from 0 to 5. Confirm the rating scale and the measure logic, because the value looks low next to satisfaction scores of about 3.4.
-2. Label the gender categories directly on the donut chart so that percentages can be read without the legend.
-3. Add a clear label such as Attrition Rate to the table on the Attrition and Retention page. The No, Yes and Total columns are easy to misread.
-4. Add a salary comparison by attrition status so that the link between pay and leaving can be tested directly.
-5. Add a year or date slicer so that attrition and satisfaction can be viewed over time.
-6. Add a note on the sample size when a role has very few people. HR Manager, for example, has only 4 employees, so its average salary should be read with care.
-7. Keep text size and colors consistent across pages, and reduce the faded labels on some charts to improve readability.
 
 ---
 
