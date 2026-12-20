@@ -13,9 +13,7 @@
 8. [Key Insights](#-key-insights)
 9. [Solutions and Recommendations](#-solutions-and-recommendations)
 10. [Dashboard Review and Feedback](#-dashboard-review-and-feedback)
-11. [Screenshots](#-screenshots)
-12. [How to Use](#-how-to-use)
-13. [Author](#-author)
+11. [Overview Snapshot](#-Overview-Snapsho)
 
 ---
 
@@ -191,7 +189,7 @@ Notes on how to make the report stronger:
 
 ---
 
-## 🖼️ Overview
+## 🖼️ Overview Snapshot
 
 ![Overview](https://github.com/ShivaniSingh33/HR-Analytics/blob/main/Snapshot%20of%20the%20Dashboards.png)
 
