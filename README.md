@@ -192,7 +192,7 @@ Notes on how to make the report stronger:
 
 ---
 
-## 🖼️ Screenshots
+## 🖼️ Overview
 
 ![Overview](https://github.com/ShivaniSingh33/HR-Analytics/blob/main/Snapshot%20of%20the%20Dashboards.png)
 
